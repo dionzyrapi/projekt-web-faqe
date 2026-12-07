@@ -89,3 +89,89 @@ footer {
     padding-top: 15px;
     font-size: 14px;
 }
+
+.btn {
+    background-color: #ff6b00;
+    color: #ffffff;
+    border: none;
+    padding: 10px 25px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #d95a00;
+}
+
+.permbi {
+    background-color: #0b3d2e;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 5px solid #ff6b00;
+}
+
+.permbi h2 {
+    margin-top: 0;
+    font-size: 32px;
+}
+
+.titulli {
+    text-align: center;
+    color: #0b3d2e;
+    margin: 30px 0 10px;
+}
+
+/* ===== Kartat e lajmeve ===== */
+.lajmet {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.karta {
+    width: 280px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.karta-foto {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    background-color: #0b3d2e;
+}
+
+.karta-tekst {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.karta-tekst h3 {
+    margin: 5px 0;
+}
+
+.kategoria {
+    color: #ff6b00;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.data {
+    color: #777777;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+.qender {
+    text-align: center;
+    margin-bottom: 30px;
+}
