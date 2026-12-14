@@ -22,7 +22,7 @@
     <main class="forma-mbajtesi">
         <section class="forma-box">
             <h2>Kycu</h2>
-            <form id="loginForma">
+            <form id="loginForma" onsubmit="return kontrolloLogin()">
                 <div class="fusha">
                     <label for="email">Email</label>
                     <input id="email" type="email" placeholder="emri@shembull.com">
@@ -37,6 +37,7 @@
                     <input id="meMbaj" type="checkbox"> Me mbaj mend
                 </label>
 
+                <p class="gabim" id="gabimLogin"></p>
                 <input type="submit" value="Kycu" class="btn">
             </form>
             <p>Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
@@ -66,5 +67,6 @@
         </div>
     </footer>
 
+    <script src="js/forma.js"></script>
 </body>
 </html>

@@ -223,3 +223,10 @@ footer {
 .forma-box p {
     text-align: center;
 }
+
+.gabim {
+    color: #c62828;
+    text-align: center;
+    min-height: 20px;
+    margin: 0 0 10px;
+}

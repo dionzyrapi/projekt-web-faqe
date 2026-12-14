@@ -22,7 +22,7 @@
     <main class="forma-mbajtesi">
         <section class="forma-box">
             <h2>Krijo llogari</h2>
-            <form id="registerForma">
+            <form id="registerForma" onsubmit="return kontrolloRegister()">
                 <div class="fusha">
                     <label for="emri">Emri</label>
                     <input id="emri" type="text" placeholder="Emri">
@@ -71,6 +71,7 @@
                     <input id="kushtet" type="checkbox"> Pajtohem me kushtet e perdorimit
                 </label>
 
+                <p class="gabim" id="gabimRegister"></p>
                 <input type="submit" value="Regjistrohu" class="btn">
             </form>
             <p>Ke llogari? <a href="login.html">Kycu</a></p>
@@ -99,6 +100,8 @@
             <p>&copy; 2026 SportZone. Te gjitha te drejtat e rezervuara.</p>
         </div>
     </footer>
+    
+    <script src="js/forma.js"></script>
 
 </body>
 </html>
